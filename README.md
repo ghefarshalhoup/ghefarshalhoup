@@ -2,7 +2,7 @@
 
 I'm an AI engineer in Cottbus, Germany. I build AI assistants that show where their answers come from, and I test whether they really work.
 
-At IMMORISE in Berlin, I took the company's AI assistant from early prototypes to production: document search that respects access rights, source links in every answer, and regression tests. That code is private, so here is work you can open.
+At IMMORISE in Berlin, I took the company's AI assistant from early prototypes to production: document search that respects access rights, source links in the chat, and regression tests. That code is private, so here is work you can open.
 
 <table>
 <tr>
