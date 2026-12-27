@@ -21,8 +21,8 @@ At IMMORISE in Berlin, I took the company's AI assistant from early prototypes t
 <p><b><a href="https://github.com/ghefarshalhoup/german-rent-prediction">German Rent Prediction</a></b><br>Estimates what a flat should cost, with 42% less error than a rule based on city median rents. Tested on 69,134 flats it had never seen.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ghefarshalhoup/war-environment-tracker"><img src="images/war-environment-tracker.jpg" alt="The atlas with a map of Ukraine"></a>
-<p><b><a href="https://github.com/ghefarshalhoup/war-environment-tracker">The Last Trend Bender</a></b><br>An atlas of the traces of war in NASA data, built with Husam for a NASA hackathon. <a href="https://ghefarshalhoup.github.io/war-environment-tracker/#/atlas">Open it live</a>.</p>
+<a href="https://github.com/ghefarshalhoup/war-environment-tracker"><img src="images/war-environment-tracker.jpg" alt="The globe with the Ukraine study marked"></a>
+<p><b><a href="https://github.com/ghefarshalhoup/war-environment-tracker">The Last Trend Bender</a></b><br>A globe of the traces of war in NASA data, built with Husam for a NASA hackathon. <a href="https://ghefarshalhoup.github.io/war-environment-tracker/">Open it live</a>.</p>
 </td>
 </tr>
 </table>
